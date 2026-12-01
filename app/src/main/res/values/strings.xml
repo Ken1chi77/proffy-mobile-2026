@@ -2,4 +2,14 @@
     <string name="app_name">Proffy</string>
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="home_user_name">Rafael Rocha</string>
+    <string name="home_logout">Sair</string>
+    <string name="home_profile_photo">Foto de perfil</string>
+    <string name="home_illustration">Ilustração de estudo e ensino</string>
+    <string name="home_welcome">Seja bem-vindo.</string>
+    <string name="home_question">O que deseja fazer?</string>
+    <string name="home_study">Estudar</string>
+    <string name="home_teach">Dar aulas</string>
+    <string name="home_teach_soon">Em breve: dar aulas</string>
+    <string name="home_total_connections">Total de 285 conexões já realizadas</string>
 </resources>
